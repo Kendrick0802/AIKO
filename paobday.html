@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>The Girl Next Door 💕</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --accent:#e05d5d;
+  --soft:#fff8f8;
+  --card:#fffdf9;
+}
+html,body{
+  margin:0;
+  padding:0;
+  font-family:'Poppins',sans-serif;
+  background:url('cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA1L3NyLWltYWdlLTI4MDUyNS10YS1zLTQwMV8yLmpwZw.webp') center/cover no-repeat fixed;
+  color:#222;
+  overflow-x:hidden;
+  height:100%;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:rgba(255,255,255,0.86);
+  backdrop-filter:blur(10px);
+  z-index:-1;
+}
+.container{
+  max-width:900px;
+  margin:60px auto 100px;
+  background:var(--card);
+  border:3px dashed #ffb6b6;
+  border-radius:24px;
+  padding:40px 30px;
+  box-shadow:0 8px 28px rgba(0,0,0,0.15);
+  text-align:center;
+}
+h1{
+  font-family:'Great Vibes',cursive;
+  color:var(--accent);
+  font-size:3rem;
+  margin-bottom:10px;
+  text-shadow:1px 1px #ffdcdc;
+}
+
+/* Heart Button */
+#heartBtn{
+  font-size:2.2rem;
+  background:none;
+  border:none;
+  cursor:pointer;
+  margin-top:20px;
+  transition:transform .25s ease;
+}
+#heartBtn:hover{ transform:scale(1.2); }
+#heartBtn.pulse{ animation:pulse .6s ease; }
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.3);}
+  100%{transform:scale(1);}
+}
+
+/* Story dropdown only */
+.story{
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transform:translateY(-10px);
+  transition:max-height 1s ease,opacity 1s ease,transform 1s ease;
+  text-align:left;
+  margin-top:20px;
+  background:var(--soft);
+  border-radius:12px;
+  padding:0 24px;
+}
+.show-story .story{
+  max-height:1300px;
+  opacity:1;
+  transform:translateY(0);
+  padding:20px 24px;
+}
+
+/* Birthday message */
+.message{
+  background:var(--soft);
+  border-radius:16px;
+  padding:25px;
+  margin-top:30px;
+  box-shadow:inset 0 0 10px rgba(0,0,0,0.05);
+  text-align:left;
+}
+.message h2{
+  font-family:'Great Vibes',cursive;
+  color:var(--accent);
+  margin-top:0;
+}
+
+/* Photos */
+.photos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:16px;
+  margin-top:25px;
+}
+.photo{
+  width:100%;
+  border-radius:16px;
+  border:4px solid #ffbcbc;
+  cursor:pointer;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.photo:hover{ transform:scale(1.03); box-shadow:0 8px 20px rgba(0,0,0,0.2); }
+
+/* Popups */
+.popup{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:20;
+  padding:20px;
+}
+.popup-content{
+  background:var(--card);
+  padding:30px;
+  border-radius:18px;
+  max-width:600px;
+  text-align:left;
+  animation:fadeIn .6s ease;
+}
+.popup-content h2{
+  font-family:'Great Vibes',cursive;
+  color:var(--accent);
+  text-align:center;
+}
+button.close{
+  background:var(--accent);
+  color:white;
+  border:none;
+  border-radius:12px;
+  padding:10px 20px;
+  cursor:pointer;
+  display:block;
+  margin:20px auto 0;
+  font-size:1rem;
+  transition:.3s;
+}
+button.close:hover{ background:#ff7a7a; }
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* Music Button */
+#musicBtn{
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  border-radius:50%;
+  width:60px;
+  height:60px;
+  font-size:1.5rem;
+  cursor:pointer;
+  box-shadow:0 6px 15px rgba(0,0,0,0.2);
+  transition:.3s;
+  z-index:25;
+}
+#musicBtn:hover{ background:#ff7a7a; transform:scale(1.1); }
+</style>
+</head>
+<body>
+
+<div class="container" id="page">
+  <h1>The Girl Next Door 💌</h1>
+
+  <button id="heartBtn">💖</button>
+
+  <div class="story">
+    <h2 style="font-family:'Great Vibes',cursive;color:#e05d5d;text-align:center;">Our Story 💞</h2>
+    <p>Title: The Girl Next Door
+<BR><BR>
+
+I used to see her almost every day. Her classroom was literally right next to mine same floor, same hallway, just a few feet away. We never really talked. Not even a “hi.” Just passing glances when classes ended or during breaks. She always looked chill quiet, but not the type who looked lost. She had that “cool but lowkey” vibe.<BR>
+My first impression of her? She seemed smart, quiet, and kind of mysterious like someone who didn’t need to try hard to stand out.<BR>
+Weeks passed like that. Nothing really happened. Then one afternoon, we were both at UP with some common friends. It wasn’t a school event or anything just a chill hangout. We were in the same circle, but we still didn’t talk much. Just shared space. Same group, same spots, same laughs from a distance.<BR>
+But something about that day stuck with me. Maybe because that was the first time I saw her outside school. No uniform, no class schedules. She felt more real. I noticed small things how she laughed, how she looked at people when they talked, how she carried herself. After that, she wasn’t just “the girl from next door” anymore.<BR>
+And then, a few days later, our friends planned a hangout. Nothing major just a quick trip to Trinoma to take pictures and hang out after a long time not seeing each other. She was going. I was going. No pressure, but I was definitely more excited than usual.<BR>
+At Trinoma, we finally talked in person. Not just group jokes actual one-on-one conversation. She was funny, way more outgoing than I thought, and surprisingly easy to be around. We walked around, took random photos, laughed over silly stuff at the food court.<BR>
+That day? It wasn’t fancy. No romantic set-up or big moment. But for me, it changed everything. That was the first time I saw her not just as someone from the hallway, or from a group chat but as someone I genuinely wanted to know more.<BR>
+And somehow, from that Trinoma trip, everything just started falling into place.<BR>
+We kept chatting every day after that. And then one night, we found ourselves talking about our crushes. It started as a light topic, just teasing each other. But then it got a little more real. I took a chance and confessed that I liked her. I told her straight no jokes, no games.<BR>
+She went quiet for a second, then replied.<BR>
+She liked me too.<BR>
+After that, I told her I wanted to court her that I was serious. She didn’t say yes or no right away, but she didn’t push me away either. That was enough for me.<BR>
+A week later, I surprised her.
+I found out from her friends that she was part of the church choir. So one afternoon, I showed up at the church without telling her. I waited quietly near the back while she was finishing choir practice. When she saw me, her eyes lit up.<BR>
+ she walked over, smiled… and hugged me.<BR>
+That hug? I still remember how it felt. Warm, unexpected, and full of meaning like she was saying, “I see you. I feel the same.”<BR>
+After that, we went to SM together. Nothing fancy. Just walked around, talked. But that was the moment it all became real.<BR>
+From just being  in schoolmate to strangers at UP… to chatting every night… to finally sharing something real.<BR>
+That’s how I met the girl next door and slowly, she became so much more.</p>
+  </div>
+
+  <div class="message">
+    <h2>Birthday Message 🎂</h2>
+    <p>You are the most amazing person I’ve ever met so kind, caring, and full of love.
+Your patience and understanding never fail to amaze me.
+The way you light up every room with your smile and make everyone around you feel special is truly beautiful.
+You inspire me to be better every single day just by being yourself.
+Today, I celebrate you your heart, your laughter, and everything that makes you so unique and incredible.
+I love you more than words can ever express, and I’m so lucky to have you in my life. 💖</p>
+  </div>
+
+  <div class="photos">
+    <img src="581995811_1526275212016467_2299768831288776817_n.jpg" alt="Memory 1" class="photo" id="photo1">
+    <img src="582020569_831546672616296_919189543946941529_n.jpg" alt="Memory 2" class="photo" id="photo2">
+    <img src="551760528_1835123547438234_5548041106901262254_n.jpg" alt="Memory 3" class="photo" id="photo3">
+    <img src="ced6c0ff-4e63-4e4f-abe3-f45ffd588bd3.jpeg" alt="Memory 4" class="photo" id="photo4">
+
+     <img src="P.jpeg" alt="Memory 1" class="photo" id="photo1">
+    <img src="A.jpeg" alt="Memory 2" class="photo" id="photo2">
+    <img src="o.jpeg" alt="Memory 3" class="photo" id="photo3">
+    <img src="l.jpeg" alt="Memory 4" class="photo" id="photo4"> 
+    <img src="a2.jpeg" alt="Memory 1"height="246PX"class="photo" id="photo1">
+    <img src="AS.jpeg" alt="Memory 2" height="246PX" class="photo" id="photo2">
+    <img src="896ccae3-8c1c-4068-92a9-6205233f881d.jpeg"height="246PX" alt="Memory 3" class="photo" id="photo3">
+    <img src="f4c25b20-950f-434c-a8cd-8ad4f4f663d2.jpeg" height="246PX"alt="Memory 4" class="photo" id="photo4">
+  </div>
+</div>
+
+<!-- Popups -->
+<div class="popup" id="popup1"><div class="popup-content"><h2>First Our Hangout 💖</h2><p>I still remember that day we went to Trinoma together. It wasn’t anything fancy just a casual hangout with friends but for me, it meant so much more. That was the first time we really talked one-on-one, not just shared laughs from a distance.
+
+I noticed so many little things about you that day how naturally funny you are, how easy it is to be around you, and how your presence just brightens the space. Walking around, taking random photos, laughing over silly things at the food court… it felt simple, but it changed everything for me.
+
+Before that day, you were just someone from the hallway or a face in a group chat. But that Trinoma trip made me see you in a whole new light. That was when I realized I genuinely wanted to know you more, to be around you, and to share moments like that together.
+
+Thank you for that day, for your laughter, and for just being yourself. It’s one of those memories I’ll always hold close because it marked the start of something really special.</p><button class="close" data-close="1">Close</button></div></div>
+<div class="popup" id="popup2"><div class="popup-content"><h2>KKV Hangout 🌻</h2><p>I still can’t forget the day we went to KKV together. It was such a simple hangout, but every moment felt so special. I loved just being there with you walking around, looking at things together, and sharing little laughs over random stuff.
+
+I remember how you tried out makeup, and I couldn’t help but admire how effortlessly beautiful you looked. It wasn’t just about how you looked, though it was the way you enjoyed yourself, your smile, your laughter… everything about that moment made it feel magical.
+
+And of course, playing with the plushies together was such a fun and silly memory. Seeing you excited and playful like that made me realize even more how much I enjoy spending time with you, no matter how simple the activity is.
+
+That day was just a regular hangout for some, but for me, it was another moment where I got to see the real you fun, carefree, and absolutely amazing. I’ll always remember it fondly.</p><button class="close" data-close="2">Close</button></div></div>
+<div class="popup" id="popup3"><div class="popup-content"><h2>Work Immersion days 🌙</h2><p>I still can’t get over our work immersion days at National Bookstore!  Who knew that organizing books and doing tasks could be so much fun… especially with you around.
+
+Seeing you focus and handle everything so calmly just made me admire you even more. And of course, the little moments we shared sneaky laughs, helping each other out, walking around the store together made the days so much brighter. Honestly, it’s crazy how just being with you can turn the most ordinary day into something special. 
+
+Even surrounded by books and the usual routine, you made everything feel magical. I can’t stop thinking about your smile, your playful side, and the way you made me laugh even in the middle of work. You really have a way of making everything better just by being you. 
+
+I can’t wait for more ordinary days that somehow feel extraordinary… all because you’re there.</p><button class="close" data-close="3">Close</button></div></div>
+<div class="popup" id="popup4"><div class="popup-content"><h2>Rainy day at 7 11 💌</h2><p>I still smile whenever I think about that day I gave you my pants. Seeing you wear it, especially since your skirt was a bit short, made me feel like I was actually helping take care of you even in the tiniest way. It was such a simple thing, but for me, it felt special.
+
+Then, when we were walking home and got caught in the rain, it turned into a little adventure. Instead of rushing, we ended up hanging out at 7-Eleven, eating siopao, and just enjoying the moment. I loved how effortless it felt to just be with you laughing, chatting, and sharing those random little experiences that made the day so memorable.
+
+Honestly, it’s moments like that small, silly, and completely ordinary that make me realize how much I love spending time with you. Even a simple walk in the rain can feel magical if it’s with you.
+
+I can’t wait for more little adventures with you, rain or shine.</p><button class="close" data-close="4">Close</button></div></div>
+
+<!-- Music -->
+<audio id="bgMusic" src="PUBLIC - Make You Mine (Put Your Hand in Mine) [Official Video].mp3" preload="auto"></audio>
+<button id="musicBtn">🎶</button>
+
+<script>
+// Heart = dropdown toggle only
+const heartBtn=document.getElementById('heartBtn');
+const page=document.getElementById('page');
+heartBtn.addEventListener('click',()=>{
+  page.classList.toggle('show-story');
+  heartBtn.classList.add('pulse');
+  setTimeout(()=>heartBtn.classList.remove('pulse'),600);
+  heartBtn.textContent=page.classList.contains('show-story')?'💗':'💖';
+});
+
+// Popups
+document.querySelectorAll('.photo').forEach((photo,index)=>{
+  photo.addEventListener('click',()=>document.getElementById(`popup${index+1}`).style.display='flex');
+});
+document.querySelectorAll('.close').forEach(btn=>{
+  btn.addEventListener('click',()=>document.getElementById(`popup${btn.dataset.close}`).style.display='none');
+});
+
+// Music
+const music=document.getElementById('bgMusic');
+const musicBtn=document.getElementById('musicBtn');
+let isPlaying=false;
+musicBtn.addEventListener('click',()=>{
+  if(!isPlaying){music.volume=0.6;music.play();isPlaying=true;musicBtn.textContent='⏸️';}
+  else{music.pause();isPlaying=false;musicBtn.textContent='🎶';}
+});
+</script>
+</body>
+</html>
